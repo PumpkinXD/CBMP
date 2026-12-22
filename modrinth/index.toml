@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/audio-engine-tweaks.pw.toml"
-hash = "f750c189f42f1cd559ea5b2ba124d95b5ceb827d78c552a4bd489db648ccc750"
+hash = "67825d15c647338da17cd83588b01cc6ee6ffdb52e4456250fe5028ebb5232ea"
 metafile = true
 
 [[files]]
@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "bd00203527ba6b9da75423e11ad78566989b6ef910791946973df8ddb3f594dd"
+hash = "48f3e8891f2e4144ae1e3f14b663100f76fde9c0570f77f352d1974bc2aa59be"
 metafile = true
 
 [[files]]
@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "b8f9beb57a5567a8a00e4ae8cd65771782d860c0e7b49ec53dd35259c245aa5c"
+hash = "472743ec60998cd7d13f2fad15bcb9666aa5adef139e3345c905f039fdbcc620"
 metafile = true
 
 [[files]]
@@ -66,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/debugify.pw.toml"
-hash = "19234788031032cee21c300ff840c07e47f0c05f872ac2b923820a5fac2066f0"
+hash = "361d884a5475e301ee6606f56861fc7da16e581747ec63513a8525eead41ac31"
 metafile = true
 
 [[files]]
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
 
 [[files]]
@@ -206,12 +206,12 @@ metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "9ab74390b3d9cb706489afab06421fbf88c77f6796abb2799052e6229eb2eff1"
+hash = "12a70fda07c02bade8374bf66d73808e17b68b1c2b4fa75a624626a087aa8732"
 metafile = true
 
 [[files]]
 file = "mods/searchables.pw.toml"
-hash = "0b7473f1c28d641cb36c5947f26f3bba45dade0efb7d7520a91cef3be89d3612"
+hash = "714f298bed24682a35bab14cb7c885711d83f01547f19a864b92410695217a7e"
 metafile = true
 
 [[files]]
@@ -226,7 +226,7 @@ metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "43517fa4cf7211279a7228cd3d3d58c72f108e68fbc51a94360efc6aec1a08c9"
+hash = "32881ce6241899d0efa41e6003f055d30cf47299174abb161c21da3ca2127502"
 metafile = true
 
 [[files]]
