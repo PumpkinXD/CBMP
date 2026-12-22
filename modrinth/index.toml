@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "db1cb8e3a771c8fb46b00b9427ede81e13bc589b07c119066c9fe04344779644"
+
+[[files]]
 file = "config/yosbr/config/chloride-client.toml"
 hash = "91b9e02e6ce71b510f4ea21127649e51efc50af83ba3dd49024767b0d0268df9"
 
@@ -117,6 +121,11 @@ metafile = true
 [[files]]
 file = "mods/ixeris.pw.toml"
 hash = "3fc80a107b696d4fdf4d9a98ac9ccb80484e6c893031d98fda80884925217ab1"
+metafile = true
+
+[[files]]
+file = "mods/jasione.pw.toml"
+hash = "3eb77f14ac9ef4353c40c397d49ad1540fa67c3ab994ce5b751a6cc3c1145212"
 metafile = true
 
 [[files]]

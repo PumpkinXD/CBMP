@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "overrides": {
+    "chloride": {
+      "depends": {
+        "minecraft": "26.4.x"
+      }
+    }
+  }
+}
