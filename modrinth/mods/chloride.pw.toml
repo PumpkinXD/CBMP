@@ -1,13 +1,13 @@
 name = "(Sodium) Chloride"
-filename = "chloride-FABRIC-mc26.3-v2.0.3.jar"
+filename = "chloride-FABRIC-mc26.4-v2.0.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yD9qW65f/versions/fgde6emR/chloride-FABRIC-mc26.3-v2.0.3.jar"
+url = "https://cdn.modrinth.com/data/yD9qW65f/versions/f5xo0IaF/chloride-FABRIC-mc26.4-v2.0.3.jar"
 hash-format = "sha512"
-hash = "865c9e2665e8f3cfb4227e848248ee68bfe9f5185f259603ba58957fb8a652163c9d8918bf7b606edc033aa40a6e4fbfddd2b271a05e8e2248917e83aa0193b5"
+hash = "4a2bead65690a6184e20ba69e4c932c7fe9844dd7ec6ee69db7bb24cecd84cbc97798c0c72bd6c65525662c4f34eee58807fdac25ab7adaaf93cffd7f5f16809"
 
 [update]
 [update.modrinth]
 mod-id = "yD9qW65f"
-version = "fgde6emR"
+version = "f5xo0IaF"
